@@ -1,0 +1,73 @@
+.outer {
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+}
+
+.inner {
+    background-color: beige;
+    border-radius: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 5px;
+
+}
+
+.submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+
+
+}
+
+button {
+    width: 100%;
+    background-color: blueviolet;
+    margin-bottom: 5px;
+
+}
+
+.mb {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10px;
+
+    border-radius: 5px;
+}
+
+.cen {
+    display: flex;
+    justify-content: center;
+}
+
+.fn {
+    border-radius: 5px;
+    display: flex;
+
+    background-color: aqua;
+
+
+}
+
+.add {
+    border-radius: 5px;
+    height: 20px;
+
+}
+
+.cp {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    border-radius: 5px;
+    height: 20px;
+}
+
+select {
+    border-radius: 5px;
+    height: 25px;
+}
