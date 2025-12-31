@@ -48,14 +48,14 @@ button {
     border-radius: 5px;
     display: flex;
 
-    background-color: aqua;
+
 
 
 }
 
 .add {
     border-radius: 5px;
-    height: 20px;
+
 
 }
 
@@ -64,10 +64,10 @@ button {
     flex-direction: row;
     gap: 10px;
     border-radius: 5px;
-    height: 20px;
+
 }
 
 select {
     border-radius: 5px;
-    height: 25px;
+
 }
